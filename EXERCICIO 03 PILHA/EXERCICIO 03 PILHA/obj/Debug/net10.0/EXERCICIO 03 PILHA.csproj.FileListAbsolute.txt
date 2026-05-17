@@ -1,0 +1,14 @@
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\bin\Debug\net10.0\EXERCICIO 03 PILHA.exe
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\bin\Debug\net10.0\EXERCICIO 03 PILHA.deps.json
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\bin\Debug\net10.0\EXERCICIO 03 PILHA.runtimeconfig.json
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\bin\Debug\net10.0\EXERCICIO 03 PILHA.dll
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\bin\Debug\net10.0\EXERCICIO 03 PILHA.pdb
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.AssemblyInfoInputs.cache
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.AssemblyInfo.cs
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.csproj.CoreCompileInputs.cache
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.dll
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\refint\EXERCICIO 03 PILHA.dll
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.pdb
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\EXERCICIO 03 PILHA.genruntimeconfig.cache
+C:\Users\Windows 11\source\repos\EXERCICIO 03 PILHA\EXERCICIO 03 PILHA\obj\Debug\net10.0\ref\EXERCICIO 03 PILHA.dll
